@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suhas Akella | About Me</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Link External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen text-white pt-20">
+
+    <!-- S-SPLASH SCREEN OVERLAY -->
+    <div id="splash-screen">
+        <span class="s-logo">S</span>
+    </div>
+
+    <!-- MAIN CONTENT START -->
+    <div id="main-content" class="opacity-0 transition-opacity duration-1000 delay-[3800ms]">
+
+        <!-- Fixed Navigation Bar -->
+        <header class="fixed top-0 left-0 w-full z-50 bg-black bg-opacity-95 shadow-2xl shadow-red-900/50">
+            <nav class="container mx-auto px-4 sm:px-8 py-3 flex justify-between items-center">
+                <!-- Logo/Name -->
+                <a href="index.html" class="text-2xl md:text-3xl font-black text-white rounded-sm px-1 border-b-4 border-red-600 flex-shrink-0">
+                    SUHAS AKELLA
+                </a>
+                <!-- Navigation Links - Responsive Horizontal Scroll -->
+                <div class="flex overflow-x-auto whitespace-nowrap space-x-2 sm:space-x-4 ml-4">
+                    <a href="index.html" class="nav-link active text-sm font-medium transition duration-300">About</a>
+                    <a href="experience.html" class="nav-link text-sm font-medium transition duration-300">Experience</a>
+                    <a href="academics.html" class="nav-link text-sm font-medium transition duration-300">Academics</a>
+                    <a href="skills.html" class="nav-link text-sm font-medium transition duration-300">Skills</a>
+                </div>
+                
+                <!-- Contact Icon -->
+                <button onclick="copyToClipboard('7207847995')" class="w-8 h-8 bg-red-600 rounded-lg flex items-center justify-center text-sm font-bold shadow-lg hover:bg-red-500 transition duration-300 flex-shrink-0 ml-4">
+                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m-2 4v7a2 2 0 01-2 2H5a2 2 0 01-2-2v-7"></path></svg>
+                </button>
+            </nav>
+        </header>
+
+        <main class="py-10">
+            <!-- Hero Section: The "Featured Presentation" (About Myself) -->
+            <section id="about" class="container mx-auto px-4 sm:px-8 mb-16 pt-10">
+                <div class="relative rounded-xl overflow-hidden shadow-2xl shadow-black/50 p-6 md:p-12 flex flex-col items-center bg-gray-900 border border-red-900/40">
+                    
+                    <!-- 1. Photo Placeholder -->
+                    <div class="w-40 h-40 md:w-56 md:h-56 bg-gray-700 rounded-full flex items-center justify-center flex-shrink-0 mb-6 border-4 border-red-600 shadow-xl overflow-hidden">
+                        <img src="suhas.jpeg" alt="Suhas Akella Profile Photo" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://placehold.co/224x224/374151/ffffff?text=Your+Photo+Here';">
+                    </div>
+
+                    <!-- 2. Profile Details -->
+                    <div class="flex-grow max-w-4xl text-center">
+                        <p class="text-xl text-red-500 font-semibold mb-2">NOW STREAMING: MY PROFILE</p>
+                        <h1 class="text-4xl md:text-6xl font-extrabold mb-4 leading-tight">
+                            SUHAS AKELLA
+                        </h1>
+                        <h2 class="text-xl md:text-3xl font-semibold text-gray-300 mb-6 border-b border-gray-700 pb-3">
+                            Front End Developer Intern
+                        </h2>
+                        
+                        <!-- Contact Info -->
+                        <div class="text-gray-400 text-sm md:text-base mb-6 space-y-1">
+                            <p><strong>Email:</strong> akeelasuhas@gmail.com</p>
+                            <p><strong>Phone:</strong> 7207847995</p>
+                            <p><strong>Location:</strong> Hyderabad, India 500020</p>
+                        </div>
+
+                        <p class="text-gray-400 text-base md:text-lg leading-relaxed mb-8">
+                            Expertise in **HTML, CSS, and JavaScript**. Proven ability to collaborate with clients and developers to improve user experience and resolve software issues. Experienced public speaker with participation in **over 40 debates and 23 Model United Nations** events. I thrive on building responsive, attractive web applications and solving complex problems with clean code.
+                        </p>
+                        
+                        <!-- Action Buttons -->
+                        <div class="flex flex-wrap gap-4 justify-center">
+                            <a href="experience.html" class="bg-red-600 text-white py-3 px-8 rounded-full font-bold uppercase tracking-wider hover:bg-red-500 transition duration-300 shadow-xl shadow-red-900/50 text-sm">
+                                View Experience
+                            </a>
+                            <a href="academics.html" class="bg-gray-700 text-white py-3 px-8 rounded-full font-bold uppercase tracking-wider hover:bg-gray-600 transition duration-300 shadow-xl text-sm">
+                                View Academics
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer (Shared across all pages) -->
+        <footer class="mt-16 bg-black border-t border-red-900/50 py-8">
+            <div class="container mx-auto px-4 sm:px-8 text-center text-gray-400 text-sm">
+                <p>&copy; 2025 Suhas Akella Portfolio. All rights reserved.</p>
+                <div class="mt-4 space-x-6 text-base">
+                    <a href="https://www.linkedin.com/in/akeela-suhas-759a4b291/" target="_blank" class="hover:text-red-600 transition duration-300">LinkedIn</a>
+                    <a href="https://github.com/akeelasuhas-code" target="_blank" class="hover:text-red-600 transition duration-300">GitHub</a>
+                    <a href="mailto:akeelasuhas@gmail.com" class="hover:text-red-600 transition duration-300">Contact</a>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Link External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
